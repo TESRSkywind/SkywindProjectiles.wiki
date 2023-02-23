@@ -1,5 +1,3 @@
-## Root
-
 It has single [FormIDs map](#formids) and [ModConfig](#modconfig) item for every mod you want to change.
 
 Example:
